@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>嵌入式閱讀習慣調查問卷</title>
+    <!-- 載入 Tailwind CSS 進行基本排版 -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            /* 設置字體為 Inter 和微軟正黑體 */
+            font-family: 'Inter', 'Microsoft JhengHei', sans-serif;
+            background-color: #f0ffef; /* 淺綠色背景，讓表單更突出 */
+        }
+        /* 確保 iframe 寬高能夠響應式適應 */
+        .iframe-container {
+            width: 100%;
+            height: 80vh; /* 確保在不同設備上都能看到足夠的表單內容 */
+            max-width: 800px; /* 限制最大寬度以保持排版美觀 */
+        }
+    </style>
+</head>
+<body class="p-4 sm:p-8 flex flex-col items-center justify-start min-h-screen">
+
+    <div class="max-w-4xl w-full text-center mb-6">
+        <h1 class="text-3xl font-bold text-gray-800 mb-2">閱讀、觀看與聆聽習慣調查 (嵌入式)</h1>
+        <p class="text-lg text-gray-600">這是直接嵌入您的 Google Form 頁面。請注意，表單的顯示和功能取決於 Google 表單本身的設定。</p>
+    </div>
+
+    <!-- Google Form 嵌入區域 -->
+    <div class="iframe-container bg-white rounded-xl shadow-2xl p-0 overflow-hidden">
+        <!-- 
+            使用 Google Form 的 /viewform?embedded=true 格式來嵌入表單。
+            請確保該表單的公開瀏覽連結是正確且可存取的。
+        -->
+        <iframe src="https://docs.google.com/forms/d/1BHUTKuh5rHR-xkPSFK465iyS26e6-5Jgk-lbPfvZMUA/viewform?embedded=true" 
+                width="100%" 
+                height="100%" 
+                frameborder="0" 
+                marginheight="0" 
+                marginwidth="0"
+                loading="lazy">
+            載入中...
+        </iframe>
+    </div>
+    
+    <!-- 網頁底部的資訊和感謝詞 -->
+    <div class="text-center text-sm text-gray-500 mt-6 pb-6">
+        <p class="mb-1 text-gray-700">感謝您撥冗回答！</p>
+        <p>製作人：劉國珍</p>
+    </div>
+
+</body>
+</html>
